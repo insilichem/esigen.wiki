@@ -10,7 +10,7 @@ ESIgen templates are written using [**Markdown**](https://daringfireball.net/pro
 - Sum of electronic and thermal Free Energies (eV): {{free_energy}}
 ```
 
-As you see, you just write normal Markdown (syntax is described [here](https://github.com/tchapi/markdown-cheatsheet)) and then insert the desired variables between double curly braces, like this `{{ energy }}`. Jinja2 also supports `for` loops, `if` conditionals and so on, but you won't probably need it. You can probably benefit from the [filters](http://jinja.pocoo.org/docs/2.10/templates/#filters), though, to post-process the values (ie, centering with respect to a fixed width with `{{ value|center(20) }}`)
+As you see, you just write normal Markdown (syntax is described [here](https://github.com/tchapi/markdown-cheatsheet)) and then insert the desired variables between double curly braces, like this `{{ energy }}`. Jinja2 also supports `for` loops, `if` conditionals and so on, but you won't probably need it. However, one of the advanced features might be helpful: [filters](http://jinja.pocoo.org/docs/2.10/templates/#filters), which allow you to post-process some values (ie, centering with respect to a fixed width with `{{ value|center(20) }}`)
 
 # Fields
 
