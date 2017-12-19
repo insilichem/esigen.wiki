@@ -14,30 +14,28 @@ As you see, you just write normal Markdown (syntax is described [here](https://g
 
 # Fields
 
-In the future, we will include all available keywords are listed in the `cclib` documentation, in the [Parsed data](http://cclib.github.io/data.html) section. Make sure to only use unidimensional variables; ie, single numbers (`integer` or `float` in the *Data type* column). For now,  these are the ones we support:
-
 ## Features
 
-- `{{ name }}`. Extracted from the filename, without the extension.
-- `{{ stoichiometry }}`
+- `{{ name }}`: Extracted from the filename, without the extension.
+- `{{ stoichiometry }}`.
 - `{{ alphaelectrons }}`.
-- `{{ betaelectrons }}`
-- `{{ basis_functions }}`
-- `{{ imaginary_frequencies }}`
-- `{{ mean_of_electrons }}`
+- `{{ betaelectrons }}`.
+- `{{ basis_functions }}`: Number of basis functions.
+- `{{ imaginary_frequencies }}`: Negative frequencies.
+- `{{ mean_of_electrons }}`: Mean of alpha and beta electrons.
 
 ## Magnitudes
 
-- `{{ electronic_energy }}`
-- `{{ enthalpy }}`
-- `{{ free_energy }}`
-- `{{ thermal_energy }}`
-- `{{ zeropoint_energy }}`
+- `{{ electronic_energy }}`.
+- `{{ enthalpy }}`: Sum of electronic and thermal enthalpies, eV
+- `{{ free_energy }}`: Sum of electronic and free energies, eV.
+- `{{ thermal_energy }}`: Sum of electronic and thermal energies, eV.
+- `{{ zeropoint_energy }}`: Sum of electronic and zero-point energies, eV.
 
 If a field does not appear in the provided file, but it's requested in the template, its value will be reported as `N/A`.
 
 ## Structural info
 
 - `{{ viewer3d }}`: Insert interactive 3D depiction of the structure. Only available in web UI.
-- `{{ image }}`: Static depiction of the structure. Requires PyMol.
+- `{{ image }}`: Static depiction of the structure. Requires PyMol (not available on public demo!)
 - `{{ cartesians }}`: Molecule structure exported in XYZ format.
