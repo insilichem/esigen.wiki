@@ -1,14 +1,22 @@
 # Syntax
-ESIgen templates are written using [**Markdown**](https://daringfireball.net/projects/markdown/syntax) (a subset of HTML designed to be highly readable) syntax on top of the wonderful [**Jinja2**](http://jinja.pocoo.org/) engine, which allows easy keyword replacing. A quick preview on how a ESIgen template looks like can be found in [this folder](https://github.com/insilichem/esigen/tree/master/esigen/templates/reports). They can be very simple (as `simple.md`, below) or highly complex (as `default.md`).
+ESIgen templates are written using [**Markdown**](https://daringfireball.net/projects/markdown/syntax) (a subset of HTML designed to be highly readable) syntax on top of the wonderful [**Jinja2**](http://jinja.pocoo.org/) engine, which allows easy keyword replacing. A quick preview on how a ESIgen template looks like can be found in [this folder](https://github.com/insilichem/esigen/tree/master/esigen/templates/reports). They can be highly complex (as `default.md`), or very simple (as `simple.md`, below):
 
 ```
 # {{name}}
 
 - Stoichiometry: {{stoichiometry}}
 - Electronic Energy (eV): {{electronic_energy}}
-- Sum of electronic and thermal Enthalpies (eV): {{enthalpy}}
-- Sum of electronic and thermal Free Energies (eV): {{freeenergy}}
 ```
+, which results in something like this:
+
+***
+
+# dvb_gopt
+
+- Stoichiometry: N/A
+- Electronic Energy (eV): -5.16295044221
+
+***
 
 As you see, you just write normal Markdown (syntax is described [here](https://github.com/tchapi/markdown-cheatsheet)) and then insert the desired variables between double curly braces, like this `{{ energy }}`. Jinja2 also supports `for` loops, `if` conditionals and so on, but you won't probably need it. However, one of the advanced features might be helpful: [filters](http://jinja.pocoo.org/docs/2.10/templates/#filters), which allow you to post-process some values (ie, centering with respect to a fixed width with `{{ value|center(20) }}`)
 
